@@ -1,0 +1,257 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "docs": "Documentación",
+    "github": "GitHub",
+    "npm": "npm"
+  },
+  "hero": {
+    "title": "Framework de APIs TypeScript",
+    "subtitle": "Impulsado por Rust",
+    "description": "Construye APIs escalables con una arquitectura familiar basada en decoradores, compiladas para alto rendimiento con un compilador escrito en Rust.",
+    "getStarted": "Comenzar",
+    "viewOnGithub": "Ver en GitHub"
+  },
+  "features": {
+    "title": "¿Por qué Structa?",
+    "rustPowered": {
+      "title": "Potenciado por Rust",
+      "description": "Compilación rápida y excelente rendimiento en tiempo de ejecución con TypeScript tipo-seguro."
+    },
+    "modular": {
+      "title": "Arquitectura Modular",
+      "description": "Organiza tu aplicación con módulos, controladores y servicios en una estructura limpia."
+    },
+    "di": {
+      "title": "Inyección de Dependencias",
+      "description": "Contenedor DI integrado para gestionar dependencias y promover la testabilidad."
+    },
+    "protocols": {
+      "title": "Múltiples Protocolos",
+      "description": "Soporte para HTTP, WebSockets, GraphQL y microservicios desde el inicio."
+    },
+    "guards": {
+      "title": "Guards & Middleware",
+      "description": "Autenticación, autorización y transformación de solicitudes con guards y middleware."
+    },
+    "flexible": {
+      "title": "Entrada Flexible",
+      "description": "Usa decoradores, DSL o YAML/JSON schema-first para definir tu API."
+    }
+  },
+  "footer": {
+    "license": "Licencia MIT - Construido con Rust y TypeScript"
+  },
+  "sidebar": {
+    "introduction": "Introducción",
+    "firstSteps": "Primeros Pasos",
+    "installation": "Instalación",
+    "quickStart": "Inicio Rápido",
+    "controllers": "Controladores",
+    "services": "Servicios",
+    "modules": "Módulos",
+    "guards": "Guards",
+    "middleware": "Middleware",
+    "diContainer": "Inyección de Dependencias",
+    "deployment": "Despliegue",
+    "cli": "Referencia CLI",
+    "websockets": "WebSockets",
+    "graphql": "GraphQL",
+    "swagger": "Swagger / OpenAPI"
+  },
+  "home": {
+    "nowAvailable": "Ahora disponible en npm",
+    "familiarYetPowerful": "Familiar, pero Potente",
+    "familiarDescription": "Si has usado NestJS, te sentirás como en casa. Pero con Structa, obtienes los beneficios de rendimiento de la compilación en Rust y una experiencia de desarrollo optimizada.",
+    "buildFirstApi": "Construye tu primera API",
+    "gettingStartedEasy": "Comenzar es Fácil",
+    "gettingStartedDescription": "Usa el CLI de Structa para crear tu proyecto en segundos.",
+    "installCli": "Instalar el CLI",
+    "createProject": "Crear un nuevo proyecto",
+    "startDevelopment": "Iniciar desarrollo"
+  },
+  "installation": {
+    "title": "Instalación",
+    "description": "Comienza con Structa instalando el CLI y creando tu primer proyecto.",
+    "prerequisites": "Requisitos Previos",
+    "nodeVersion": "Node.js 18 o superior",
+    "packageManagers": "npm, yarn o pnpm",
+    "installCli": "Instalar Structa CLI",
+    "installCommand": "Instala el CLI globalmente usando npm:",
+    "createProject": "Crear un Nuevo Proyecto",
+    "createCommand": "Inicializa un nuevo proyecto Structa:",
+    "devServer": "Iniciar el Servidor de Desarrollo",
+    "devCommand": "Inicia el servidor de desarrollo con recarga en caliente:",
+    "nextSteps": "Próximos Pasos",
+    "learnControllers": "Aprende sobre Controladores - Manejar solicitudes HTTP",
+    "learnServices": "Aprende sobre Servicios - Capa de lógica de negocio",
+    "learnModules": "Aprende sobre Módulos - Organiza tu aplicación"
+  },
+  "quickStart": {
+    "title": "Inicio Rápido",
+    "description": "Construyamos una API REST simple con Structa.",
+    "createProject": "Crear el Proyecto",
+    "defineService": "Definir un Servicio",
+    "createController": "Crear un Controlador",
+    "createModule": "Crear un Módulo",
+    "startApplication": "Iniciar la Aplicación",
+    "runServer": "Ejecutar el Servidor",
+    "testApi": "Probar tu API",
+    "getAllUsers": "Obtener todos los usuarios",
+    "getSingleUser": "Obtener un solo usuario",
+    "createUser": "Crear un usuario",
+    "congratulations": "¡Felicitaciones! Has construido tu primera API con Structa.",
+    "nextSteps": "Próximos Pasos",
+    "learnControllers": "Aprende más sobre enrutamiento y manejo de solicitudes",
+    "learnServices": "Inyección de dependencias y lógica de negocio",
+    "learnGuards": "Agregar autenticación"
+  },
+  "controllers": {
+    "title": "Controladores",
+    "description": "Los controladores manejan las solicitudes HTTP entrantes y devuelven respuestas al cliente.",
+    "basicController": "Controlador Básico",
+    "httpDecorators": "Decoradores de Métodos HTTP",
+    "routeParameters": "Parámetros de Ruta",
+    "requestBody": "Cuerpo de la Solicitud",
+    "asyncControllers": "Controladores Asíncronos",
+    "get": "GET",
+    "post": "POST",
+    "put": "PUT",
+    "patch": "PATCH",
+    "delete": "DELETE",
+    "options": "OPTIONS",
+    "head": "HEAD",
+    "retrieve": "Recuperar recursos",
+    "create": "Crear nuevo recurso",
+    "updateFull": "Actualizar recurso completo",
+    "updatePartial": "Actualización parcial",
+    "remove": "Eliminar recurso",
+    "cors": "Preflight CORS",
+    "headersOnly": "Solo encabezados",
+    "nextSteps": "Próximos Pasos",
+    "learnServices": "Aprender sobre inyección de dependencias",
+    "learnGuards": "Agregar autenticación"
+  },
+  "services": {
+    "title": "Servicios",
+    "description": "Los servicios son la columna vertebral de la lógica de negocio en las aplicaciones Structa.",
+    "basicService": "Servicio Básico",
+    "dependencyInjection": "Inyección de Dependencias",
+    "injectingServices": "Inyectando Servicios",
+    "singleton": "Alcance Singleton",
+    "nextSteps": "Próximos Pasos",
+    "learnModules": "Aprender sobre organizar con módulos",
+    "learnDi": "Aprender sobre el contenedor DI"
+  },
+  "modules": {
+    "title": "Módulos",
+    "description": "Los módulos proporcionan organización y configuración para tu aplicación.",
+    "basicModule": "Módulo Básico",
+    "featureModules": "Módulos de Características",
+    "importingModules": "Importando Módulos",
+    "globalModules": "Módulos Globales",
+    "nextSteps": "Próximos Pasos",
+    "learnControllers": "Aprender sobre enrutamiento HTTP",
+    "learnServices": "Aprender sobre servicios"
+  },
+  "guards": {
+    "title": "Guards",
+    "description": "Los guards determinan si una solicitud debe ser manejada por el controlador de ruta.",
+    "basicGuard": "Guard Básico",
+    "guardInterface": "Interfaz de Guard",
+    "usingGuards": "Usando Guards",
+    "multipleGuards": "Múltiples Guards",
+    "rolesGuard": "Ejemplo de Guard de Roles",
+    "nextSteps": "Próximos Pasos",
+    "learnMiddleware": "Aprender sobre middleware",
+    "learnInterceptors": "Aprender sobre interceptores"
+  },
+  "middleware": {
+    "title": "Middleware",
+    "description": "Las funciones middleware interceptan solicitudes antes de que lleguen al controlador de ruta.",
+    "basicMiddleware": "Middleware Básico",
+    "globalMiddleware": "Middleware Global",
+    "usingMiddleware": "Usando Middleware",
+    "nextSteps": "Próximos Pasos",
+    "learnGuards": "Aprender sobre guards",
+    "learnInterceptors": "Aprender sobre interceptores"
+  },
+  "diContainer": {
+    "title": "Inyección de Dependencias",
+    "description": "El contenedor DI gestiona el ciclo de vida y las dependencias de tus servicios.",
+    "providers": "Proveedores",
+    "tokens": "Tokens de Inyección",
+    "scopes": "Alcances",
+    "nextSteps": "Próximos Pasos",
+    "learnModules": "Aprender sobre módulos"
+  },
+  "deployment": {
+    "title": "Despliegue",
+    "description": "Despliega tu aplicación Structa en varias plataformas.",
+    "buildProduction": "Compilar para Producción",
+    "environmentVariables": "Variables de Entorno",
+    "dockerDeployment": "Despliegue con Docker",
+    "pm2Deployment": "Despliegue con PM2",
+    "performanceTips": "Consejos de Rendimiento",
+    "productionMode": "Activar modo producción",
+    "clustering": "Usar clustering",
+    "compression": "Habilitar compresión",
+    "caching": "Agregar caché",
+    "databaseOptimization": "Optimización de base de datos",
+    "serverlessWarning": "Para plataformas serverless, asegúrate de que tu aplicación no dependa de estado singleton entre solicitudes.",
+    "nextSteps": "Próximos Pasos"
+  },
+  "cli": {
+    "title": "Referencia CLI",
+    "description": "El CLI de Structa proporciona comandos para inicializar, construir y gestionar tus proyectos.",
+    "globalOptions": "Opciones Globales",
+    "help": "Mostrar ayuda",
+    "version": "Mostrar versión del CLI",
+    "verbose": "Habilitar salida detallada",
+    "quiet": "Suprimir salida",
+    "init": "Crear un nuevo proyecto",
+    "dev": "Iniciar servidor de desarrollo",
+    "build": "Compilar para producción",
+    "start": "Iniciar servidor de producción",
+    "generate": "Generar archivos de código",
+    "add": "Agregar componentes",
+    "info": "Mostrar información del proyecto",
+    "docs": "Generar documentación",
+    "nextSteps": "Próximos Pasos"
+  },
+  "websockets": {
+    "title": "WebSockets",
+    "description": "Structa soporta comunicación WebSocket para funciones en tiempo real.",
+    "installation": "Instalación",
+    "gateway": "Gateway",
+    "decorators": "Decoradores",
+    "moduleSetup": "Configuración del Módulo",
+    "broadcasting": "Difusión",
+    "clientExample": "Ejemplo de Cliente",
+    "nextSteps": "Próximos Pasos"
+  },
+  "graphql": {
+    "title": "GraphQL",
+    "description": "Structa proporciona un módulo GraphQL para consultas flexibles de API.",
+    "installation": "Instalación",
+    "schemaFirst": "Enfoque Schema-First",
+    "codeFirst": "Enfoque Code-First",
+    "resolvers": "Clases Resolver",
+    "moduleSetup": "Configuración del Módulo",
+    "setup": "Configuración",
+    "subscriptions": "Suscripciones",
+    "context": "Contexto",
+    "validation": "Validación",
+    "nextSteps": "Próximos Pasos"
+  },
+  "swagger": {
+    "title": "Swagger / OpenAPI",
+    "description": "Documenta tu API automáticamente con Swagger y OpenAPI 3.0.",
+    "setup": "Configuración",
+    "decorators": "Decoradores de Documentación",
+    "apiResponse": "Respuestas de API",
+    "apiTags": "Agrupar con Tags",
+    "schemas": "Definir Schemas",
+    "nextSteps": "Próximos Pasos"
+  }
+}

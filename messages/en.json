@@ -1,0 +1,257 @@
+{
+  "navigation": {
+    "home": "Home",
+    "docs": "Documentation",
+    "github": "GitHub",
+    "npm": "npm"
+  },
+  "hero": {
+    "title": "TypeScript API Framework",
+    "subtitle": "Powered by Rust",
+    "description": "Build scalable APIs with a familiar decorator-based architecture, compiled for performance with a Rust-powered compiler.",
+    "getStarted": "Get Started",
+    "viewOnGithub": "View on GitHub"
+  },
+  "features": {
+    "title": "Why Structa?",
+    "rustPowered": {
+      "title": "Rust-Powered",
+      "description": "Fast compilation and excellent runtime performance with type-safe TypeScript output."
+    },
+    "modular": {
+      "title": "Modular Architecture",
+      "description": "Organize your application with modules, controllers, and services in a clean structure."
+    },
+    "di": {
+      "title": "Dependency Injection",
+      "description": "Built-in DI container for managing dependencies and promoting testability."
+    },
+    "protocols": {
+      "title": "Multiple Protocols",
+      "description": "Support for HTTP, WebSockets, GraphQL, and microservices out of the box."
+    },
+    "guards": {
+      "title": "Guards & Middleware",
+      "description": "Authentication, authorization, and request transformation with guards and middleware."
+    },
+    "flexible": {
+      "title": "Flexible Input",
+      "description": "Use decorators, DSL, or schema-first YAML/JSON to define your API."
+    }
+  },
+  "footer": {
+    "license": "MIT License - Built with Rust and TypeScript"
+  },
+  "sidebar": {
+    "introduction": "Introduction",
+    "firstSteps": "First Steps",
+    "installation": "Installation",
+    "quickStart": "Quick Start",
+    "controllers": "Controllers",
+    "services": "Services",
+    "modules": "Modules",
+    "guards": "Guards",
+    "middleware": "Middleware",
+    "diContainer": "Dependency Injection",
+    "deployment": "Deployment",
+    "cli": "CLI Reference",
+    "websockets": "WebSockets",
+    "graphql": "GraphQL",
+    "swagger": "Swagger / OpenAPI"
+  },
+  "home": {
+    "nowAvailable": "Now available on npm",
+    "familiarYetPowerful": "Familiar, Yet Powerful",
+    "familiarDescription": "If you have used NestJS, you will feel right at home. But with Structa, you get the performance benefits of Rust compilation and a streamlined developer experience.",
+    "buildFirstApi": "Build your first API",
+    "gettingStartedEasy": "Getting Started is Easy",
+    "gettingStartedDescription": "Use the Structa CLI to bootstrap your project in seconds.",
+    "installCli": "Install the CLI",
+    "createProject": "Create a new project",
+    "startDevelopment": "Start development"
+  },
+  "installation": {
+    "title": "Installation",
+    "description": "Get started with Structa by installing the CLI and creating your first project.",
+    "prerequisites": "Prerequisites",
+    "nodeVersion": "Node.js 18 or higher",
+    "packageManagers": "npm, yarn, or pnpm",
+    "installCli": "Install Structa CLI",
+    "installCommand": "Install the CLI globally using npm:",
+    "createProject": "Create a New Project",
+    "createCommand": "Initialize a new Structa project:",
+    "devServer": "Start the development server",
+    "devCommand": "Start the development server with hot reload:",
+    "nextSteps": "Next Steps",
+    "learnControllers": "Learn about Controllers - Handle HTTP requests",
+    "learnServices": "Learn about Services - Business logic layer",
+    "learnModules": "Learn about Modules - Organize your application"
+  },
+  "quickStart": {
+    "title": "Quick Start",
+    "description": "Let&apos;s build a simple REST API with Structa.",
+    "createProject": "Create the Project",
+    "defineService": "Define a Service",
+    "createController": "Create a Controller",
+    "createModule": "Create a Module",
+    "startApplication": "Start the Application",
+    "runServer": "Run the Server",
+    "testApi": "Test Your API",
+    "getAllUsers": "Get all users",
+    "getSingleUser": "Get a single user",
+    "createUser": "Create a user",
+    "congratulations": "Congratulations! You have built your first Structa API.",
+    "nextSteps": "Next Steps",
+    "learnControllers": "Learn more about routing and request handling",
+    "learnServices": "Dependency injection and business logic",
+    "learnGuards": "Add authentication"
+  },
+  "controllers": {
+    "title": "Controllers",
+    "description": "Controllers handle incoming HTTP requests and return responses to the client.",
+    "basicController": "Basic Controller",
+    "httpDecorators": "HTTP Method Decorators",
+    "routeParameters": "Route Parameters",
+    "requestBody": "Request Body",
+    "asyncControllers": "Async Controllers",
+    "get": "GET",
+    "post": "POST",
+    "put": "PUT",
+    "patch": "PATCH",
+    "delete": "DELETE",
+    "options": "OPTIONS",
+    "head": "HEAD",
+    "retrieve": "Retrieve resources",
+    "create": "Create new resource",
+    "updateFull": "Update entire resource",
+    "updatePartial": "Partial update",
+    "remove": "Remove resource",
+    "cors": "CORS preflight",
+    "headersOnly": "Headers only",
+    "nextSteps": "Next Steps",
+    "learnServices": "Learn about dependency injection",
+    "learnGuards": "Add authentication"
+  },
+  "services": {
+    "title": "Services",
+    "description": "Services are the backbone of business logic in Structa applications.",
+    "basicService": "Basic Service",
+    "dependencyInjection": "Dependency Injection",
+    "injectingServices": "Injecting Services",
+    "singleton": "Singleton Scope",
+    "nextSteps": "Next Steps",
+    "learnModules": "Learn about organizing with modules",
+    "learnDi": "Learn about the DI container"
+  },
+  "modules": {
+    "title": "Modules",
+    "description": "Modules provide organization and configuration for your application.",
+    "basicModule": "Basic Module",
+    "featureModules": "Feature Modules",
+    "importingModules": "Importing Modules",
+    "globalModules": "Global Modules",
+    "nextSteps": "Next Steps",
+    "learnControllers": "Learn about HTTP routing",
+    "learnServices": "Learn about services"
+  },
+  "guards": {
+    "title": "Guards",
+    "description": "Guards determine whether a request should be handled by the route handler.",
+    "basicGuard": "Basic Guard",
+    "guardInterface": "Guard Interface",
+    "usingGuards": "Using Guards",
+    "multipleGuards": "Multiple Guards",
+    "rolesGuard": "Roles Guard Example",
+    "nextSteps": "Next Steps",
+    "learnMiddleware": "Learn about middleware",
+    "learnInterceptors": "Learn about interceptors"
+  },
+  "middleware": {
+    "title": "Middleware",
+    "description": "Middleware functions intercept requests before they reach the route handler.",
+    "basicMiddleware": "Basic Middleware",
+    "globalMiddleware": "Global Middleware",
+    "usingMiddleware": "Using Middleware",
+    "nextSteps": "Next Steps",
+    "learnGuards": "Learn about guards",
+    "learnInterceptors": "Learn about interceptors"
+  },
+  "diContainer": {
+    "title": "Dependency Injection",
+    "description": "The DI container manages the lifecycle and dependencies of your services.",
+    "providers": "Providers",
+    "tokens": "Injection Tokens",
+    "scopes": "Scopes",
+    "nextSteps": "Next Steps",
+    "learnModules": "Learn about modules"
+  },
+  "deployment": {
+    "title": "Deployment",
+    "description": "Deploy your Structa application to various platforms.",
+    "buildProduction": "Build for Production",
+    "environmentVariables": "Environment Variables",
+    "dockerDeployment": "Docker Deployment",
+    "pm2Deployment": "PM2 Deployment",
+    "performanceTips": "Performance Tips",
+    "productionMode": "Enable production mode",
+    "clustering": "Use clustering",
+    "compression": "Enable compression",
+    "caching": "Add caching",
+    "databaseOptimization": "Database optimization",
+    "serverlessWarning": "For serverless platforms, ensure your application does not rely on singleton state between requests.",
+    "nextSteps": "Next Steps"
+  },
+  "cli": {
+    "title": "CLI Reference",
+    "description": "The Structa CLI provides commands to initialize, build, and manage your projects.",
+    "globalOptions": "Global Options",
+    "help": "Show help information",
+    "version": "Show CLI version",
+    "verbose": "Enable verbose output",
+    "quiet": "Suppress output",
+    "init": "Create a new project",
+    "dev": "Start development server",
+    "build": "Build for production",
+    "start": "Start production server",
+    "generate": "Generate code files",
+    "add": "Add components",
+    "info": "Display project information",
+    "docs": "Generate documentation",
+    "nextSteps": "Next Steps"
+  },
+  "websockets": {
+    "title": "WebSockets",
+    "description": "Structa supports WebSocket communication for real-time features.",
+    "installation": "Installation",
+    "gateway": "Gateway",
+    "decorators": "Decorators",
+    "moduleSetup": "Module Setup",
+    "broadcasting": "Broadcasting",
+    "clientExample": "Client Example",
+    "nextSteps": "Next Steps"
+  },
+  "graphql": {
+    "title": "GraphQL",
+    "description": "Structa provides a GraphQL module for flexible API queries.",
+    "installation": "Installation",
+    "schemaFirst": "Schema-First Approach",
+    "codeFirst": "Code-First Approach",
+    "resolvers": "Resolver Classes",
+    "moduleSetup": "Module Setup",
+    "setup": "Setup",
+    "subscriptions": "Subscriptions",
+    "context": "Context",
+    "validation": "Validation",
+    "nextSteps": "Next Steps"
+  },
+  "swagger": {
+    "title": "Swagger / OpenAPI",
+    "description": "Auto-generate API documentation with Swagger and OpenAPI 3.0.",
+    "setup": "Setup",
+    "decorators": "Documentation Decorators",
+    "apiResponse": "API Responses",
+    "apiTags": "Grouping with Tags",
+    "schemas": "Defining Schemas",
+    "nextSteps": "Next Steps"
+  }
+}
