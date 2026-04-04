@@ -57,7 +57,8 @@
     "cli": "CLI Reference",
     "websockets": "WebSockets",
     "graphql": "GraphQL",
-    "swagger": "Swagger / OpenAPI"
+    "swagger": "Swagger / OpenAPI",
+    "testing": "Testing"
   },
   "home": {
     "nowAvailable": "Now available on npm",
@@ -252,6 +253,16 @@
     "apiResponse": "API Responses",
     "apiTags": "Grouping with Tags",
     "schemas": "Defining Schemas",
+    "nextSteps": "Next Steps"
+  },
+  "testing": {
+    "title": "Testing",
+    "description": "Structa provides Jest-inspired testing utilities for easy unit and integration testing.",
+    "testingModule": "TestingModule",
+    "mocking": "Mocking",
+    "expect": "Expect Assertions",
+    "spies": "Spies",
+    "async": "Async Tests",
     "nextSteps": "Next Steps"
   }
 }

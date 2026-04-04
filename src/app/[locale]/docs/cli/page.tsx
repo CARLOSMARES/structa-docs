@@ -136,20 +136,23 @@ structa-cli docs --output ./docs`}
       <CodeBlock
         language="bash"
         code={`# GraphQL support
-npm install @structa-cli/graphql
+npm install @structa/graphql
 
 # WebSockets support
-npm install @structa-cli/websockets
+npm install @structa/websockets
 
 # Swagger/OpenAPI documentation
-npm install @structa-cli/swagger
+npm install @structa/swagger
+
+# Testing utilities
+npm install @structa/testing
 
 # Validation
-npm install @structa-cli/validator
+npm install @structa/validator
 
 # Database ORM integration
-npm install @structa-cli/typeorm
-npm install @structa-cli/prisma`}
+npm install @structa/typeorm
+npm install @structa/prisma`}
       />
 
       <Callout type="info">
@@ -163,6 +166,7 @@ npm install @structa-cli/prisma`}
         <li><Link href={`/${locale}/docs/deployment`}>{isSpanish ? 'Despliegue' : 'Deployment'}</Link> - {isSpanish ? 'Despliega tu aplicación' : 'Deploy your application'}</li>
         <li><Link href={`/${locale}/docs/swagger`}>Swagger</Link> - {isSpanish ? 'Documenta tu API' : 'Document your API'}</li>
         <li><Link href={`/${locale}/docs/graphql`}>GraphQL</Link> - {isSpanish ? 'Añade soporte GraphQL' : 'Add GraphQL support'}</li>
+        <li><Link href={`/${locale}/docs/testing`}>Testing</Link> - {isSpanish ? 'Prueba tu código' : 'Test your code'}</li>
       </ul>
     </>
   );

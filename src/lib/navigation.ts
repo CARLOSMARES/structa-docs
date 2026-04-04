@@ -61,4 +61,8 @@ export const docsNavigation: NavItem[] = [
     key: "swagger",
     href: "/docs/swagger",
   },
+  {
+    key: "testing",
+    href: "/docs/testing",
+  },
 ];
