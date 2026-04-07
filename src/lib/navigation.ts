@@ -6,78 +6,78 @@ export interface NavItem {
 
 export const docsNavigation: NavItem[] = [
   {
-    key: "introduction",
+    key: "sidebar.introduction",
     href: "/docs",
   },
   {
-    key: "firstSteps",
+    key: "sidebar.firstSteps",
     href: "/docs/first-steps",
     children: [
-      { key: "installation", href: "/docs/first-steps/installation" },
-      { key: "quickStart", href: "/docs/first-steps/quick-start" },
+      { key: "sidebar.installation", href: "/docs/first-steps/installation" },
+      { key: "sidebar.quickStart", href: "/docs/first-steps/quick-start" },
     ],
   },
   {
-    key: "cli",
+    key: "sidebar.cli",
     href: "/docs/cli",
   },
   {
-    key: "dsl",
+    key: "sidebar.dsl",
     href: "/docs/dsl",
   },
   {
-    key: "controllers",
+    key: "sidebar.controllers",
     href: "/docs/controllers",
   },
   {
-    key: "services",
+    key: "sidebar.services",
     href: "/docs/services",
   },
   {
-    key: "modules",
+    key: "sidebar.modules",
     href: "/docs/modules",
   },
   {
-    key: "guards",
+    key: "sidebar.guards",
     href: "/docs/guards",
   },
   {
-    key: "middleware",
+    key: "sidebar.middleware",
     href: "/docs/middleware",
   },
   {
-    key: "diContainer",
+    key: "sidebar.diContainer",
     href: "/docs/di-container",
   },
   {
-    key: "deployment",
+    key: "sidebar.deployment",
     href: "/docs/deployment",
   },
   {
-    key: "websockets",
+    key: "sidebar.websockets",
     href: "/docs/websockets",
   },
   {
-    key: "graphql",
+    key: "sidebar.graphql",
     href: "/docs/graphql",
   },
   {
-    key: "swagger",
+    key: "sidebar.swagger",
     href: "/docs/swagger",
   },
   {
-    key: "testing",
+    key: "sidebar.testing",
     href: "/docs/testing",
   },
   {
-    key: "packages",
+    key: "sidebar.packages",
     href: "/docs/packages",
     children: [
-      { key: "orm", href: "/docs/packages/orm" },
-      { key: "validation", href: "/docs/packages/validation" },
-      { key: "cache", href: "/docs/packages/cache" },
-      { key: "queue", href: "/docs/packages/queue" },
-      { key: "mail", href: "/docs/packages/mail" },
+      { key: "sidebar.orm", href: "/docs/packages/orm" },
+      { key: "sidebar.validation", href: "/docs/packages/validation" },
+      { key: "sidebar.cache", href: "/docs/packages/cache" },
+      { key: "sidebar.queue", href: "/docs/packages/queue" },
+      { key: "sidebar.mail", href: "/docs/packages/mail" },
     ],
   },
 ];
