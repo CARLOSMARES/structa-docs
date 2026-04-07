@@ -22,6 +22,10 @@ export const docsNavigation: NavItem[] = [
     href: "/docs/cli",
   },
   {
+    key: "dsl",
+    href: "/docs/dsl",
+  },
+  {
     key: "controllers",
     href: "/docs/controllers",
   },

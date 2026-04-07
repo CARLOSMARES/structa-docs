@@ -55,6 +55,7 @@
     "diContainer": "Inyección de Dependencias",
     "deployment": "Despliegue",
     "cli": "Referencia CLI",
+    "dsl": "Sintaxis DSL",
     "websockets": "WebSockets",
     "graphql": "GraphQL",
     "swagger": "Swagger / OpenAPI",
@@ -255,14 +256,27 @@
     "schemas": "Definir Schemas",
     "nextSteps": "Próximos Pasos"
   },
-  "testing": {
+"testing": {
     "title": "Testing",
-    "description": "Structa proporciona utilities de testing inspiradas en Jest para facilitar las pruebas unitarias y de integración.",
+    "description": "Structa proporciona utilidades de testing inspiradas en Jest para facilitar las pruebas unitarias y de integración.",
     "testingModule": "TestingModule",
     "mocking": "Mocking",
     "expect": "Expect Assertions",
     "spies": "Spies",
     "async": "Tests Asíncronos",
     "nextSteps": "Próximos Pasos"
+  },
+  "dsl": {
+    "title": "Sintaxis DSL",
+    "description": "Aprende sobre la sintaxis DSL de archivos .structa para definir los componentes de tu aplicación.",
+    "overview": "Resumen",
+    "keywords": "Palabras Clave",
+    "decorators": "Decoradores",
+    "httpDecorators": "Decoradores HTTP",
+    "diDecorators": "Decoradores de Inyección de Dependencias",
+    "dataTypes": "Tipos de Datos",
+    "modules": "Módulos",
+    "nextSteps": "Próximos Pasos"
   }
+}
 }

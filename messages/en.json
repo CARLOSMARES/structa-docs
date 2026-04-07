@@ -55,6 +55,7 @@
     "diContainer": "Dependency Injection",
     "deployment": "Deployment",
     "cli": "CLI Reference",
+    "dsl": "DSL Syntax",
     "websockets": "WebSockets",
     "graphql": "GraphQL",
     "swagger": "Swagger / OpenAPI",
@@ -263,6 +264,18 @@
     "expect": "Expect Assertions",
     "spies": "Spies",
     "async": "Async Tests",
+    "nextSteps": "Next Steps"
+  },
+  "dsl": {
+    "title": "DSL Syntax",
+    "description": "Learn about the .structa DSL syntax for defining your application components.",
+    "overview": "Overview",
+    "keywords": "Keywords",
+    "decorators": "Decorators",
+    "httpDecorators": "HTTP Decorators",
+    "diDecorators": "Dependency Injection Decorators",
+    "dataTypes": "Data Types",
+    "modules": "Modules",
     "nextSteps": "Next Steps"
   }
 }
