@@ -59,7 +59,13 @@
     "websockets": "WebSockets",
     "graphql": "GraphQL",
     "swagger": "Swagger / OpenAPI",
-    "testing": "Testing"
+    "testing": "Testing",
+    "packages": "Paquetes",
+    "orm": "ORM",
+    "validation": "Validación",
+    "cache": "Caché",
+    "queue": "Cola",
+    "mail": "Correo"
   },
   "home": {
     "nowAvailable": "Ahora disponible en npm",
