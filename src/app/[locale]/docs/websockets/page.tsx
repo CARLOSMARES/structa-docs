@@ -29,9 +29,9 @@ export default function WebSocketsPage() {
       <h2>{t('gateway')}</h2>
 
       <CodeBlock
-        title="events.gateway.ts"
-        language="typescript"
-        code={`import { Gateway, SubscribeMessage, WebSocketServer } from '@structa/runtime';
+        title="events.gateway.structa"
+        language="structa"
+        code={`import { Gateway, SubscribeMessage, WebSocketServer } from '@structa/http';
 import { Server } from 'socket.io';
 
 @Gateway()
@@ -49,9 +49,9 @@ export class EventsGateway {
       <h2>{t('broadcasting')}</h2>
 
       <CodeBlock
-        title="events.gateway.ts"
-        language="typescript"
-        code={`import { Gateway, SubscribeMessage, WebSocketServer } from '@structa/runtime';
+        title="events.gateway.structa"
+        language="structa"
+        code={`import { Gateway, SubscribeMessage, WebSocketServer } from '@structa/http';
 
 @Gateway()
 export class EventsGateway {
@@ -71,9 +71,9 @@ export class EventsGateway {
       <h2>{t('guards')}</h2>
 
       <CodeBlock
-        title="events.gateway.ts"
-        language="typescript"
-        code={`import { Gateway, UseGuards } from '@structa/runtime';
+        title="events.gateway.structa"
+        language="structa"
+        code={`import { Gateway, UseGuards } from '@structa/http';
 import { WsAuthGuard } from './ws-auth.guard';
 
 @Gateway()

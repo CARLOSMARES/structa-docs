@@ -24,9 +24,9 @@ export default function MiddlewarePage() {
       <h2>{t('basicMiddleware')}</h2>
 
       <CodeBlock
-        title="logger.middleware.ts"
-        language="typescript"
-        code={`import { Injectable, NestMiddleware } from '@structa/runtime';
+        title="logger.middleware.structa"
+        language="structa"
+        code={`import { Injectable, NestMiddleware } from '@structa/http';
 import { Request, Response, NextFunction } from 'express';
 
 @Injectable()
@@ -49,8 +49,8 @@ export class LoggerMiddleware implements NestMiddleware {
 
       <CodeBlock
         title="app.module.ts"
-        language="typescript"
-        code={`import { Module, MiddlewareConsumer } from '@structa/runtime';
+        language="structa"
+        code={`import { Module, MiddlewareConsumer } from '@structa/http';
 import { LoggerMiddleware } from './logger.middleware';
 
 @Module({
@@ -65,8 +65,8 @@ export class AppModule {}`}
 
       <CodeBlock
         title="app.module.ts"
-        language="typescript"
-        code={`import { Module } from '@structa/runtime';
+        language="structa"
+        code={`import { Module } from '@structa/http';
 
 export const TimingMiddleware = (req: any, res: any, next: any) => {
   const start = Date.now();

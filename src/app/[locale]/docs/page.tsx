@@ -51,7 +51,7 @@ export default function DocsPage() {
 
       <CodeBlock
         title="Decorator-based TypeScript"
-        language="typescript"
+        language="structa"
         code={`// Decorator-based TypeScript
 @Controller('users')
 class UsersController {
@@ -70,9 +70,9 @@ controller('users') {
       <h2>{isSpanish ? 'Ejemplo Rápido' : 'Quick Example'}</h2>
 
       <CodeBlock
-        title="user.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get, Post } from '@structa/runtime';
+        title="user.controller.structa"
+        language="structa"
+        code={`import { Controller, Get, Post } from '@structa/http';
 
 @Controller('users')
 export class UsersController {

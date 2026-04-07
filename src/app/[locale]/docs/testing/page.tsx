@@ -29,8 +29,8 @@ export default function TestingPage() {
       </p>
 
       <CodeBlock
-        title="users.service.spec.ts"
-        language="typescript"
+        title="users.service.spec.structa"
+        language="structa"
         code={`import { describe, it, expect, beforeEach } from '@structa/testing';
 import { createTestingModule, TestingModule } from '@structa/testing';
 import { UsersService } from './users.service';
@@ -69,8 +69,8 @@ describe('UsersService', () => {
       </p>
 
       <CodeBlock
-        title="users.service.spec.ts"
-        language="typescript"
+        title="users.service.spec.structa"
+        language="structa"
         code={`import { createMock, mockProvider } from '@structa/testing';
 
 describe('UsersService', () => {
@@ -111,7 +111,7 @@ describe('UsersService', () => {
       </p>
 
       <CodeBlock
-        language="typescript"
+        language="structa"
         code={`import { expect } from '@structa/testing';
 
 it('should pass assertions', () => {
@@ -139,7 +139,7 @@ it('should test throws', () => {
       </p>
 
       <CodeBlock
-        language="typescript"
+        language="structa"
         code={`import { Spy, when } from '@structa/testing';
 
 it('should spy on methods', () => {
@@ -160,7 +160,7 @@ it('should spy on methods', () => {
 
       <h2>{t('async')}</h2>
       <CodeBlock
-        language="typescript"
+        language="structa"
         code={`import { describe, it, expect } from '@structa/testing';
 
 describe('Async tests', () => {

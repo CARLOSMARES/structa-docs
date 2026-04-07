@@ -24,9 +24,9 @@ export default function SwaggerPage() {
       <h2>{t('setup')}</h2>
 
       <CodeBlock
-        title="app.module.ts"
-        language="typescript"
-        code={`import { Module } from '@structa/runtime';
+        title="app.module.structa"
+        language="structa"
+        code={`import { Module } from '@structa/http';
 import { SwaggerModule } from '@structa/swagger';
 
 @Module({
@@ -51,9 +51,9 @@ export class AppModule {}`}
       <h2>{t('decorators')}</h2>
 
       <CodeBlock
-        title="users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get, Post, Body, Param } from '@structa/runtime';
+        title="users.controller.structa"
+        language="structa"
+        code={`import { Controller, Get, Post, Body, Param } from '@structa/http';
 import { ApiTags, ApiOperation, ApiResponse } from '@structa/swagger';
 
 @ApiTags('Users')
@@ -87,8 +87,8 @@ export class UsersController {
       <h2>{t('schemas')}</h2>
 
       <CodeBlock
-        title="users.dto.ts"
-        language="typescript"
+        title="users.dto.structa"
+        language="structa"
         code={`import { ApiProperty } from '@structa/swagger';
 
 export class CreateUserDto {

@@ -30,8 +30,8 @@ export default function GraphQLPage() {
 
       <CodeBlock
         title="app.module.ts"
-        language="typescript"
-        code={`import { Module } from '@structa/runtime';
+        language="structa"
+        code={`import { Module } from '@structa/http';
 import { GraphQLModule } from '@structa/graphql';
 
 @Module({
@@ -49,8 +49,8 @@ export class AppModule {}`}
       <h2>{t('resolvers')}</h2>
 
       <CodeBlock
-        title="users.resolver.ts"
-        language="typescript"
+        title="users.resolver.structa"
+        language="structa"
         code={`import { Resolver, Query, Mutation, Args } from '@structa/graphql';
 import { UsersService } from './users.service';
 
@@ -78,8 +78,8 @@ export class UsersResolver {
       <h2>{t('codeFirst')}</h2>
 
       <CodeBlock
-        title="user.object.ts"
-        language="typescript"
+        title="user.object.structa"
+        language="structa"
         code={`import { ObjectType, Field, Int } from '@structa/graphql';
 
 @ObjectType()

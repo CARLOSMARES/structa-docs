@@ -182,10 +182,10 @@ export default function HomePage() {
                   <div className="w-3 h-3 rounded-full bg-red-500/80" />
                   <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
                   <div className="w-3 h-3 rounded-full bg-green-500/80" />
-                  <span className="ml-2 text-sm text-zinc-500">users.controller.ts</span>
+                  <span className="ml-2 text-sm text-zinc-500">users.controller.structa</span>
                 </div>
                 <pre className="p-6 text-sm overflow-x-auto">
-                  <code className="text-zinc-300">{`import { Controller, Get, Post } from '@structa/runtime';
+                  <code className="text-zinc-300">{`import { Controller, Get, Post } from '@structa/http';
 
 @Controller('users')
 export class UsersController {

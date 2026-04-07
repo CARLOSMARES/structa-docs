@@ -24,9 +24,9 @@ export default function ModulesPage() {
       <h2>{t('basicModule')}</h2>
 
       <CodeBlock
-        title="users.module.ts"
-        language="typescript"
-        code={`import { Module } from '@structa/runtime';
+        title="users.module.structa"
+        language="structa"
+        code={`import { Module } from '@structa/http';
 import { UsersController } from './users.controller';
 import { UsersService } from './users.service';
 
@@ -41,9 +41,9 @@ export class UsersModule {}`}
       <h2>{t('rootModule')}</h2>
 
       <CodeBlock
-        title="app.module.ts"
-        language="typescript"
-        code={`import { Module } from '@structa/runtime';
+        title="app.module.structa"
+        language="structa"
+        code={`import { Module } from '@structa/http';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
 
@@ -56,9 +56,9 @@ export class AppModule {}`}
       <h2>{t('featureModules')}</h2>
 
       <CodeBlock
-        title="posts/posts.module.ts"
-        language="typescript"
-        code={`import { Module } from '@structa/runtime';
+        title="posts/posts.module.structa"
+        language="structa"
+        code={`import { Module } from '@structa/http';
 import { PostsController } from './posts.controller';
 import { PostsService } from './posts.service';
 import { UsersModule } from '../users/users.module';
@@ -80,9 +80,9 @@ export class PostsModule {}`}
       <h2>{t('globalModules')}</h2>
 
       <CodeBlock
-        title="config/config.module.ts"
-        language="typescript"
-        code={`import { Module, Global } from '@structa/runtime';
+        title="config/config.module.structa"
+        language="structa"
+        code={`import { Module, Global } from '@structa/http';
 
 @Global()
 @Module({
@@ -95,9 +95,9 @@ export class ConfigModule {}`}
       <h2>{t('dynamicModules')}</h2>
 
       <CodeBlock
-        title="database.module.ts"
-        language="typescript"
-        code={`import { Module, DynamicModule } from '@structa/runtime';
+        title="database.module.structa"
+        language="structa"
+        code={`import { Module, DynamicModule } from '@structa/http';
 
 @Module({})
 export class DatabaseModule {

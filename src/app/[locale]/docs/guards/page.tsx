@@ -24,9 +24,9 @@ export default function GuardsPage() {
       <h2>{t('basicGuard')}</h2>
 
       <CodeBlock
-        title="auth.guard.ts"
-        language="typescript"
-        code={`import { Injectable, CanActivate, ExecutionContext } from '@structa/runtime';
+        title="auth.guard.structa"
+        language="structa"
+        code={`import { Injectable, CanActivate, ExecutionContext } from '@structa/http';
 
 @Injectable()
 export class AuthGuard implements CanActivate {
@@ -51,8 +51,8 @@ export class AuthGuard implements CanActivate {
 
       <CodeBlock
         title="users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get, Post, UseGuards } from '@structa/runtime';
+        language="structa"
+        code={`import { Controller, Get, Post, UseGuards } from '@structa/http';
 import { AuthGuard } from '../guards/auth.guard';
 
 @Controller('users')
@@ -73,9 +73,9 @@ export class UsersController {
       <h2>{t('roleBasedGuards')}</h2>
 
       <CodeBlock
-        title="roles.guard.ts"
-        language="typescript"
-        code={`import { Injectable, CanActivate, ExecutionContext, SetMetadata } from '@structa/runtime';
+        title="roles.guard.structa"
+        language="structa"
+        code={`import { Injectable, CanActivate, ExecutionContext, SetMetadata } from '@structa/http';
 
 export const Roles = (...roles: string[]) => SetMetadata('roles', roles);
 
@@ -96,8 +96,8 @@ export class RolesGuard implements CanActivate {
 
       <CodeBlock
         title="users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get, UseGuards } from '@structa/runtime';
+        language="structa"
+        code={`import { Controller, Get, UseGuards } from '@structa/http';
 import { RolesGuard, Roles } from '../guards/roles.guard';
 
 @Controller('users')

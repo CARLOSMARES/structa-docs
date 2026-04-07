@@ -24,9 +24,9 @@ export default function ServicesPage() {
       <h2>{t('basicService')}</h2>
 
       <CodeBlock
-        title="users.service.ts"
-        language="typescript"
-        code={`import { Injectable } from '@structa/runtime';
+        title="users.service.structa"
+        language="structa"
+        code={`import { Injectable } from '@structa/http';
 
 @Injectable()
 export class UsersService {
@@ -54,9 +54,9 @@ export class UsersService {
       <h2>{t('dependencyInjection')}</h2>
 
       <CodeBlock
-        title="users.service.ts"
-        language="typescript"
-        code={`import { Injectable } from '@structa/runtime';
+        title="users.service.structa"
+        language="structa"
+        code={`import { Injectable } from '@structa/http';
 import { DatabaseService } from './database.service';
 
 @Injectable()
@@ -88,9 +88,9 @@ export class UsersService {
       <h2>{t('asyncServices')}</h2>
 
       <CodeBlock
-        title="cache.service.ts"
-        language="typescript"
-        code={`import { Injectable } from '@structa/runtime';
+        title="cache.service.structa"
+        language="structa"
+        code={`import { Injectable } from '@structa/http';
 
 @Injectable()
 export class CacheService {
@@ -120,9 +120,9 @@ export class CacheService {
       <h2>{t('serviceScopes')}</h2>
 
       <CodeBlock
-        title="request.service.ts"
-        language="typescript"
-        code={`import { Injectable, Scope } from '@structa/runtime';
+        title="request.service.structa"
+        language="structa"
+        code={`import { Injectable, Scope } from '@structa/http';
 
 // Singleton (default)
 @Injectable()

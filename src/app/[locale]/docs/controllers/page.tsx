@@ -23,9 +23,9 @@ export default function ControllersPage() {
       <h2>{t('basicController')}</h2>
 
       <CodeBlock
-        title="users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get } from '@structa/runtime';
+        title="users.controller.structa"
+        language="structa"
+        code={`import { Controller, Get } from '@structa/http';
 
 @Controller('users')
 export class UsersController {
@@ -60,9 +60,9 @@ export class UsersController {
       <h2>{t('routeParameters')}</h2>
 
       <CodeBlock
-        title="users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get, Param, Query } from '@structa/runtime';
+        title="users.controller.structa"
+        language="structa"
+        code={`import { Controller, Get, Param, Query } from '@structa/http';
 
 @Controller('users')
 export class UsersController {
@@ -86,9 +86,9 @@ export class UsersController {
       <h2>{t('requestBody')}</h2>
 
       <CodeBlock
-        title="users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Post, Body } from '@structa/runtime';
+        title="users.controller.structa"
+        language="structa"
+        code={`import { Controller, Post, Body } from '@structa/http';
 
 @Controller('users')
 export class UsersController {
@@ -107,9 +107,9 @@ export class UsersController {
       <h2>{t('asyncControllers')}</h2>
 
       <CodeBlock
-        title="users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get } from '@structa/runtime';
+        title="users.controller.structa"
+        language="structa"
+        code={`import { Controller, Get } from '@structa/http';
 
 @Controller('users')
 export class UsersController {

@@ -26,9 +26,9 @@ npm run dev`}
       <h2>{t('createController')}</h2>
 
       <CodeBlock
-        title="src/users.controller.ts"
-        language="typescript"
-        code={`import { Controller, Get, Post, Body } from '@structa/runtime';
+        title="src/users.controller.structa"
+        language="structa"
+        code={`import { Controller, Get, Post, Body } from '@structa/http';
 
 @Controller('users')
 export class UsersController {
@@ -59,9 +59,9 @@ export class UsersController {
       <h2>{t('defineService')}</h2>
 
       <CodeBlock
-        title="src/users.service.ts"
-        language="typescript"
-        code={`import { Injectable } from '@structa/runtime';
+        title="src/users.service.structa"
+        language="structa"
+        code={`import { Injectable } from '@structa/http';
 
 @Injectable()
 export class UsersService {
@@ -82,9 +82,9 @@ export class UsersService {
       <h2>{t('createModule')}</h2>
 
       <CodeBlock
-        title="src/app.module.ts"
-        language="typescript"
-        code={`import { Module } from '@structa/runtime';
+        title="src/app.module.structa"
+        language="structa"
+        code={`import { Module } from '@structa/http';
 import { UsersController } from './users.controller';
 import { UsersService } from './users.service';
 
@@ -98,9 +98,9 @@ export class AppModule {}`}
       <h2>{t('startApplication')}</h2>
 
       <CodeBlock
-        title="src/main.ts"
-        language="typescript"
-        code={`import { StructaFactory } from '@structa/runtime';
+        title="src/main.structa"
+        language="structa"
+        code={`import { StructaFactory } from '@structa/http';
 import { AppModule } from './app.module';
 
 async function bootstrap() {
