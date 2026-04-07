@@ -18,10 +18,14 @@ export default function CLIPage() {
 
       <CodeBlock
         language="bash"
-        code={`npm install -g @structa-cli/cli
+        code={`# Build from source
+cargo build --release
 
-# or using npx
-npx @structa-cli/cli init my-project`}
+# Add to PATH (Linux/Mac)
+sudo cp target/release/structa /usr/local/bin/
+
+# Run directly
+./target/release/structa init my-api`}
       />
 
       <h2>{isSpanish ? 'Comandos Principales' : 'Main Commands'}</h2>
@@ -29,16 +33,16 @@ npx @structa-cli/cli init my-project`}
       <CodeBlock
         language="bash"
         code={`# Initialize a new project
-structa-cli init my-api
+structa init my-api
 
 # Start development server
-structa-cli dev
+structa dev
 
 # Build for production
-structa-cli build
+structa build
 
 # Generate OpenAPI documentation
-structa-cli docs`}
+structa docs`}
       />
 
       <h2>{isSpanish ? 'Agregar Componentes' : 'Add Components'}</h2>
@@ -51,28 +55,28 @@ structa-cli docs`}
       <CodeBlock
         language="bash"
         code={`# Add a controller
-structa-cli add controller UserController
+structa add controller UserController
 
 # Add a service
-structa-cli add service UserService
+structa add service UserService
 
 # Add a module
-structa-cli add module UserModule
+structa add module UserModule
 
 # Add middleware
-structa-cli add middleware AuthMiddleware
+structa add middleware AuthMiddleware
 
 # Add a guard
-structa-cli add guard AuthGuard
+structa add guard AuthGuard
 
 # Add a GraphQL resolver
-structa-cli add resolver UserResolver
+structa add resolver UserResolver
 
 # Add a WebSocket gateway
-structa-cli add gateway ChatGateway
+structa add gateway ChatGateway
 
 # Specify custom path
-structa-cli add controller UserController --path src/users`}
+structa add controller UserController --path src/users`}
       />
 
       <h2>{isSpanish ? 'Opciones de Desarrollo' : 'Development Options'}</h2>
@@ -80,16 +84,16 @@ structa-cli add controller UserController --path src/users`}
       <CodeBlock
         language="bash"
         code={`# Development with custom port
-structa-cli dev --port 3001
+structa dev --port 3001
 
 # Enable hot reload
-structa-cli dev --hot-reload
+structa dev --hot-reload
 
 # Watch mode for building
-structa-cli build --watch
+structa build --watch
 
 # Specify source and output directories
-structa-cli build --source src --output dist`}
+structa build --source src --output dist`}
       />
 
       <h2>{isSpanish ? 'Generar desde Schema' : 'Generate from Schema'}</h2>
@@ -102,13 +106,13 @@ structa-cli build --source src --output dist`}
       <CodeBlock
         language="bash"
         code={`# Generate from schema.yaml
-structa-cli generate --schema schema.yaml
+structa generate --schema schema.yaml
 
 # Specify output directory
-structa-cli generate --output src/generated
+structa generate --output src/generated
 
 # Watch for changes
-structa-cli generate --watch`}
+structa generate --watch`}
       />
 
       <h2>{isSpanish ? 'Generar Documentación' : 'Generate Documentation'}</h2>
@@ -116,14 +120,14 @@ structa-cli generate --watch`}
       <CodeBlock
         language="bash"
         code={`# Generate OpenAPI JSON spec
-structa-cli docs
+structa docs
 
 # Generate in specific format
-structa-cli docs --format openapi
-structa-cli docs --format html
+structa docs --format openapi
+structa docs --format html
 
 # Specify output directory
-structa-cli docs --output ./docs`}
+structa docs --output ./docs`}
       />
 
       <h2>{isSpanish ? 'Paquetes Adicionales' : 'Additional Packages'}</h2>
@@ -157,8 +161,8 @@ npm install @structa/prisma`}
 
       <Callout type="info">
         {isSpanish
-          ? 'Usa structa-cli --help para ver todos los comandos disponibles.'
-          : 'Use structa-cli --help to see all available commands.'}
+          ? 'Usa structa --help para ver todos los comandos disponibles.'
+          : 'Use structa --help to see all available commands.'}
       </Callout>
 
       <h2>{t('nextSteps')}</h2>

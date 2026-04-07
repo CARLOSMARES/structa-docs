@@ -17,7 +17,7 @@ export default function ControllersPage() {
         {isSpanish 
           ? 'Crea un controlador rápidamente: '
           : 'Quickly create a controller: '}
-        <code>structa-cli add controller NombreController</code>
+        <code>structa add controller NombreController</code>
       </Callout>
 
       <h2>{t('basicController')}</h2>

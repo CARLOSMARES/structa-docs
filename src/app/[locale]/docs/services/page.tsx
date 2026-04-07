@@ -18,7 +18,7 @@ export default function ServicesPage() {
         {isSpanish 
           ? 'Crea un servicio rápidamente: '
           : 'Quickly create a service: '}
-        <code>structa-cli add service NombreService</code>
+        <code>structa add service NombreService</code>
       </Callout>
 
       <h2>{t('basicService')}</h2>

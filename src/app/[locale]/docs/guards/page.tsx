@@ -18,7 +18,7 @@ export default function GuardsPage() {
         {isSpanish 
           ? 'Crea un guard rápidamente: '
           : 'Quickly create a guard: '}
-        <code>structa-cli add guard NombreGuard</code>
+        <code>structa add guard NombreGuard</code>
       </Callout>
 
       <h2>{t('basicGuard')}</h2>

@@ -18,7 +18,7 @@ export default function MiddlewarePage() {
         {isSpanish 
           ? 'Crea un middleware rápidamente: '
           : 'Quickly create a middleware: '}
-        <code>structa-cli add middleware NombreMiddleware</code>
+        <code>structa add middleware NombreMiddleware</code>
       </Callout>
 
       <h2>{t('basicMiddleware')}</h2>

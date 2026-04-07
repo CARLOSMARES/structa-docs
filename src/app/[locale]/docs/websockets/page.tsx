@@ -23,7 +23,7 @@ export default function WebSocketsPage() {
         {isSpanish 
           ? 'Crea un gateway: '
           : 'Create a gateway: '}
-        <code>structa-cli add gateway NombreGateway</code>
+        <code>structa add gateway NombreGateway</code>
       </Callout>
 
       <h2>{t('gateway')}</h2>

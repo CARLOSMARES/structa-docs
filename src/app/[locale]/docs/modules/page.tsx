@@ -18,7 +18,7 @@ export default function ModulesPage() {
         {isSpanish 
           ? 'Crea un módulo rápidamente: '
           : 'Quickly create a module: '}
-        <code>structa-cli add module NombreModule</code>
+        <code>structa add module NombreModule</code>
       </Callout>
 
       <h2>{t('basicModule')}</h2>

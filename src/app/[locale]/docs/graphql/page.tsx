@@ -23,7 +23,7 @@ export default function GraphQLPage() {
         {isSpanish 
           ? 'Crea un resolver: '
           : 'Create a resolver: '}
-        <code>structa-cli add resolver NombreResolver</code>
+        <code>structa add resolver NombreResolver</code>
       </Callout>
 
       <h2>{t('setup')}</h2>
