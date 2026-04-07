@@ -277,5 +277,46 @@
     "dataTypes": "Data Types",
     "modules": "Modules",
     "nextSteps": "Next Steps"
+  },
+  "packages": {
+    "packages": "Packages",
+    "orm": "ORM",
+    "validation": "Validation",
+    "cache": "Cache",
+    "queue": "Queue",
+    "mail": "Mail"
+  },
+  "orm": {
+    "title": "ORM",
+    "description": "Lightweight ORM for Structa with support for MySQL, PostgreSQL, and SQLite.",
+    "setup": "Setup",
+    "entities": "Entities",
+    "repository": "Repository Pattern",
+    "migrations": "Migrations"
+  },
+  "validation": {
+    "title": "Validation",
+    "description": "Input validation with decorators for Structa framework.",
+    "decorators": "Validation Decorators",
+    "customValidation": "Custom Validation"
+  },
+  "cache": {
+    "title": "Cache",
+    "description": "Caching with support for Memory, Redis, and File drivers.",
+    "drivers": "Drivers",
+    "memory": "Memory Driver",
+    "redis": "Redis Driver"
+  },
+  "queue": {
+    "title": "Queue",
+    "description": "Job queue system with retry support and multiple drivers.",
+    "jobs": "Jobs",
+    "retry": "Retry & Backoff"
+  },
+  "mail": {
+    "title": "Mail",
+    "description": "Email sending with support for SMTP, SendGrid, and test driver.",
+    "drivers": "Drivers",
+    "templates": "Templates"
   }
 }

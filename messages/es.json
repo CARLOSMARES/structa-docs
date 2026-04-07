@@ -277,6 +277,46 @@
     "dataTypes": "Tipos de Datos",
     "modules": "Módulos",
     "nextSteps": "Próximos Pasos"
+  },
+  "packages": {
+    "packages": "Paquetes",
+    "orm": "ORM",
+    "validation": "Validación",
+    "cache": "Caché",
+    "queue": "Cola",
+    "mail": "Correo"
+  },
+  "orm": {
+    "title": "ORM",
+    "description": "ORM ligero para Structa con soporte para MySQL, PostgreSQL y SQLite.",
+    "setup": "Configuración",
+    "entities": "Entidades",
+    "repository": "Patrón Repository",
+    "migrations": "Migraciones"
+  },
+  "validation": {
+    "title": "Validación",
+    "description": "Validación de entrada con decoradores para el framework Structa.",
+    "decorators": "Decoradores de Validación",
+    "customValidation": "Validación Personalizada"
+  },
+  "cache": {
+    "title": "Caché",
+    "description": "Caché con soporte para drivers Memory, Redis y File.",
+    "drivers": "Drivers",
+    "memory": "Driver Memory",
+    "redis": "Driver Redis"
+  },
+  "queue": {
+    "title": "Cola",
+    "description": "Sistema de colas de trabajos con soporte de reintento y múltiples drivers.",
+    "jobs": "Trabajos",
+    "retry": "Reintento y Backoff"
+  },
+  "mail": {
+    "title": "Correo",
+    "description": "Envío de correos con soporte para SMTP, SendGrid y driver de prueba.",
+    "drivers": "Drivers",
+    "templates": "Plantillas"
   }
-}
 }

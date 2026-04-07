@@ -69,4 +69,15 @@ export const docsNavigation: NavItem[] = [
     key: "testing",
     href: "/docs/testing",
   },
+  {
+    key: "packages",
+    href: "/docs/packages",
+    children: [
+      { key: "orm", href: "/docs/packages/orm" },
+      { key: "validation", href: "/docs/packages/validation" },
+      { key: "cache", href: "/docs/packages/cache" },
+      { key: "queue", href: "/docs/packages/queue" },
+      { key: "mail", href: "/docs/packages/mail" },
+    ],
+  },
 ];
